@@ -1,0 +1,25 @@
+# AHYK API Router 插件测试文件
+
+## 二级路由示例
+将光标放在以下路由上，然后按 Ctrl+Shift+R (Windows/Linux) 或 Cmd+Shift+R (Mac) 进行跳转：
+
+IndexInit/index
+User/login
+Product/list
+Order/detail
+
+## 三级路由示例
+ahuyikao/Controller/getCourseUrl
+ahuyikao/User/profile
+ahuyikao/Product/search
+
+## 自定义模块配置示例
+tiku/Question/list
+tiku/Question/detail
+tiku/Question/add
+
+## 注意事项
+1. 确保光标放在路由文本上
+2. 路由格式必须正确（用/分隔）
+3. 对应的控制器文件必须存在
+4. 方法名会自动添加action前缀 

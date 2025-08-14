@@ -1,0 +1,4 @@
+.specstory/
+.vscode/
+out/
+node_modules/
